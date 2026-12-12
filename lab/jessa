@@ -1,0 +1,3 @@
+#!/bin/sh
+# ./jessa play|scan|survey|render ...   (run with no arguments for help)
+exec uv run --quiet --project "$(dirname "$0")" jessa "$@"
